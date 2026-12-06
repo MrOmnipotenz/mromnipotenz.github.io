@@ -4,4 +4,4 @@ Statische Seite für GitHub Pages: Spieleübersicht, Support, Impressum, Datensc
 
 - Impressum: `impressum/index.html`
 - Datenschutzerklärung (eRecht24-Text einfügen): `datenschutz/index.html`
-- Platzhalter wie `[STUDIONAME]` und `[SUPPORT-EMAIL]` per Suchen & Ersetzen füllen.
+- Platzhalter wie wie `[Vorname Nachname]` per Suchen & Ersetzen füllen.
